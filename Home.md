@@ -2,8 +2,11 @@
 
 **Data Engineering:**
     Compute: code, python, R, Julia, Spark , Hadoop
+
     Storage/Databse: git, SQL, NoSQL(Mongodb, Memcached - put unstructured json files), HBase, disk memory
+
     devops: AWS, docker, mesos, repeatibility
+
     product - Application : databse, web, API, UI, story etc
    
 **ML and AI:**
