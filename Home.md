@@ -13,6 +13,7 @@ Output - Prediction, Analytics etc
 **Algorithms**
 
 Broadly, there are 3 types of Machine Learning Algorithms
+
 1. Supervised Learning
 How it works: This algorithm consist of a target / outcome variable (or dependent variable) which is to be predicted from a given set of predictors (independent variables). Using these set of variables, we generate a function that map inputs to desired outputs. The training process continues until the model achieves a desired level of accuracy on the training data. Examples of Supervised Learning: Regression, Decision Tree, Random Forest, KNN, Logistic Regression etc.
 
@@ -27,16 +28,16 @@ How it works: Using this algorithm, the machine is trained to make specific deci
 List of Common Machine Learning Algorithms
 Here is the list of commonly used machine learning algorithms. These algorithms can be applied to almost any data problem:
 
-Linear Regression
-Logistic Regression
-Decision Tree
-SVM
-Naive Bayes
-kNN
-K-Means
-Random Forest
-Dimensionality Reduction Algorithms
-Gradient Boosting algorithms
+**Linear Regression**
+**Logistic Regression**
+**Decision Tree**
+**SVM**
+**Naive Bayes**
+**kNN**
+**K-Means**
+**Random Forest**
+**Dimensionality Reduction Algorithms**
+**Gradient Boosting algorithms**
 
 
 **Basics of Linear Algebra **
