@@ -28,25 +28,19 @@ How it works: Using this algorithm, the machine is trained to make specific deci
 List of Common Machine Learning Algorithms
 Here is the list of commonly used machine learning algorithms. These algorithms can be applied to almost any data problem:
 
-**Linear Regression**
+**Linear Classifiers: Logistic Regression, Naive Bayes Classifier**
 
-**Logistic Regression**
+**Nearest Neighbor**
 
-**Decision Tree**
+**Support Vector Machines**
 
-**SVM**
+**Decision Trees**
 
-**Naive Bayes**
-
-**kNN**
-
-**K-Means**
+**Boosted Trees**
 
 **Random Forest**
 
-**Dimensionality Reduction Algorithms**
-
-**Gradient Boosting algorithms**
+**Neural Networks**
 
 
 **Basics of Linear Algebra **
