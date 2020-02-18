@@ -41,3 +41,17 @@ In machine learning and statistics, classification is a supervised learning appr
 **Random Forest**
 
 **Neural Networks**
+
+
+.1 Best Free Machine Learning Courses
+These next two free courses are world-class (from Harvard and Stanford) resources for Sponge Mode.
+
+Task: Complete at least one of the courses below.
+
+
+Harvard's Data Science Course
+End-to-end data science course. While there’s less  emphasis on ML than in Andrew Ng’s course, you’ll get more practice with the entire data science workflow from data collection to analysis. (Course Homepage | Lecture Videos and Slides | Homework Assignments)
+
+
+Stanford's Machine Learning Course
+This is the famous course taught by Andrew Ng, and it’s the gold standard when it comes to learning machine learning theory. These videos really clear up the core concepts behind ML. If you only have time for 1 course, we recommend this one. (Course Videos)
