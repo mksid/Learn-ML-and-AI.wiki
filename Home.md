@@ -61,5 +61,8 @@ https://github.com/CS109Hubway/classp
 
 Stanford
 
+https://www.youtube.com/watch?v=qeHZOdmJvFU&list=PLZ9qNFMHZ-A4rycgrgOYma6zxF4BZGGPW&index=1
+
+
 
 
